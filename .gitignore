@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# PHP dependencies
+vendor/
+
+# Node dependencies
+node_modules/
+
+# Runtime files
+*.log
+*.cache
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary debug scripts
+inspect_order_items.php
+inspect_today_orders.php
+verify_today_totals.php
+debug_order_create.php
+
+# Uploads / temp data
+uploads/
